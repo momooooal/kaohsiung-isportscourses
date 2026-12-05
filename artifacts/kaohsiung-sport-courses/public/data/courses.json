@@ -1672,645 +1672,6 @@
     ]
   },
   {
-    "id": "course-3727",
-    "coursePkno": "3727",
-    "title": "成熟獨立單車騎士養成班",
-    "category": "單車",
-    "location": "夢想空間-高雄會議中心",
-    "district": "左營區",
-    "address": "高雄市三民區博愛一路287號9樓",
-    "time": "1900~2100、2000~2100",
-    "startDate": "2026-05-04",
-    "endDate": "2026-07-23",
-    "registrationStartDate": "2026-04-02",
-    "registrationEndDate": "2026-04-24",
-    "status": "報名已截止",
-    "spotsTotal": 20,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "1.李志聰(小李老師)-高雄港都社區大學講師、KCP協會監事、KCP山林團團長。 2.蔡黃勃毓(小蔡老師)-KCP專任講師與幹部，前捷安特資深員工，有捷安特公司核發的C&B級技師證照，騎車、修車、組車與補給救援資歷與經歷。 3.賴玠豪(Benson LAI)-R&B Fitness 體能/體適能教練、EOXi 國際飛輪教學系統教練培訓講師、有氧老師...",
-    "description": "1.單車基礎技能養成 2.單車進階技能養成 3.飛輪課訓練",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=3727",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=3727",
-    "organizer": "高雄市自行車運動推廣協會",
-    "targetAudience": "不限制參與對象及比例",
-    "studentCategory": "一般",
-    "contactName": "洪志青",
-    "contactPhone": "(0933)241934",
-    "sessions": [
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150504",
-        "time": "1900~2100",
-        "location": "夢想空間-高雄會議中心",
-        "address": "高雄市三民區博愛一路287號9樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150511",
-        "time": "1900~2100",
-        "location": "夢想空間-高雄會議中心",
-        "address": "高雄市三民區博愛一路287號9樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150518",
-        "time": "1900~2100",
-        "location": "夢想空間-高雄會議中心",
-        "address": "高雄市三民區博愛一路287號9樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150525",
-        "time": "1900~2100",
-        "location": "夢想空間-高雄會議中心",
-        "address": "高雄市三民區博愛一路287號9樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150601",
-        "time": "1900~2100",
-        "location": "夢想空間-高雄會議中心",
-        "address": "高雄市三民區博愛一路287號9樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150608",
-        "time": "1900~2100",
-        "location": "夢想空間-高雄會議中心",
-        "address": "高雄市三民區博愛一路287號9樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150615",
-        "time": "1900~2100",
-        "location": "夢想空間-高雄會議中心",
-        "address": "高雄市三民區博愛一路287號9樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150622",
-        "time": "1900~2100",
-        "location": "夢想空間-高雄會議中心",
-        "address": "高雄市三民區博愛一路287號9樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150629",
-        "time": "1900~2100",
-        "location": "夢想空間-高雄會議中心",
-        "address": "高雄市三民區博愛一路287號9樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150706",
-        "time": "1900~2100",
-        "location": "夢想空間-高雄會議中心",
-        "address": "高雄市三民區博愛一路287號9樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150713",
-        "time": "1900~2100",
-        "location": "夢想空間-高雄會議中心",
-        "address": "高雄市三民區博愛一路287號9樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150720",
-        "time": "1900~2100",
-        "location": "夢想空間-高雄會議中心",
-        "address": "高雄市三民區博愛一路287號9樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150507",
-        "time": "2000~2100",
-        "location": "R&B Fitness",
-        "address": "高雄市左營區博愛二路8號3樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150514",
-        "time": "2000~2100",
-        "location": "R&B Fitness",
-        "address": "高雄市左營區博愛二路8號3樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150521",
-        "time": "2000~2100",
-        "location": "R&B Fitness",
-        "address": "高雄市左營區博愛二路8號3樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150528",
-        "time": "2000~2100",
-        "location": "R&B Fitness",
-        "address": "高雄市左營區博愛二路8號3樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150604",
-        "time": "2000~2100",
-        "location": "R&B Fitness",
-        "address": "高雄市左營區博愛二路8號3樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150611",
-        "time": "2000~2100",
-        "location": "R&B Fitness",
-        "address": "高雄市左營區博愛二路8號3樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150618",
-        "time": "2000~2100",
-        "location": "R&B Fitness",
-        "address": "高雄市左營區博愛二路8號3樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150625",
-        "time": "2000~2100",
-        "location": "R&B Fitness",
-        "address": "高雄市左營區博愛二路8號3樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150702",
-        "time": "2000~2100",
-        "location": "R&B Fitness",
-        "address": "高雄市左營區博愛二路8號3樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150709",
-        "time": "2000~2100",
-        "location": "R&B Fitness",
-        "address": "高雄市左營區博愛二路8號3樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150716",
-        "time": "2000~2100",
-        "location": "R&B Fitness",
-        "address": "高雄市左營區博愛二路8號3樓"
-      },
-      {
-        "topic": "成熟獨立單車騎士養成班",
-        "dates": "1150723",
-        "time": "2000~2100",
-        "location": "R&B Fitness",
-        "address": "高雄市左營區博愛二路8號3樓"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "自行車運動",
-    "activityPkno": "44815",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44815&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150402~1150424",
-    "rawCoursePeriod": "1150504~1150723",
-    "matchScore": 27,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊"
-    ]
-  },
-  {
-    "id": "course-4272",
-    "coursePkno": "4272",
-    "title": "活力拳擊全方位健康課程1",
-    "category": "技擊類",
-    "location": "飛越-拳擊&綜合武術運動中心",
-    "district": "楠梓區",
-    "address": "高雄市楠梓區德民路109號",
-    "time": "0900~1030",
-    "startDate": "2026-05-04",
-    "endDate": "2026-07-23",
-    "registrationStartDate": "2026-04-10",
-    "registrationEndDate": "2026-04-10",
-    "status": "報名已截止",
-    "spotsTotal": 20,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "高雄市綜合武術協會總教練朱怡彰 飛越拳擊與綜合武術運動中心教練劉明信 飛越拳擊與綜合武術運動中心教練陳明昌 飛越拳擊與綜合武術運動中心教練幸敬翔",
-    "description": "(一)授課對象：年齡 25 至 64 歲成人，無拳擊基礎亦可參加，每梯20 人。 (二)授課頻率：每週 2 次，每次90 分鐘(上午9時至10時30分)。 (三)授課師資：由具體育署認證或拳擊相關協會合格教練授課。 (四)教學方式：採分組互動、示範教學與體驗實作相結合，讓學員以安全、有趣的方式接觸拳擊。 (五)安全管理：提供必要護具、墊具及緊急醫療箱。 (六) 每人1,000元報名費(保證金)，完成全部課程60%者，予以全數退回。",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4272",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4272",
-    "organizer": "高雄市綜合武術協會",
-    "targetAudience": "不限制參與對象及比例",
-    "studentCategory": "一般",
-    "contactName": "朱怡彰",
-    "contactPhone": "(0912)195587",
-    "sessions": [
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150702",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150706",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150709",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150713",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150716",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150720",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150723",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150629",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150504",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150507",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150511",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150514",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150518",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150521",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150525",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150528",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150601",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150604",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150608",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150611",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150615",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150618",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150622",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程1",
-        "dates": "1150625",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "活力拳擊全方位健康課程",
-    "activityPkno": "44832",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44832&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150410~1150410",
-    "rawCoursePeriod": "1150504~1150723",
-    "matchScore": 31,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱高度相近"
-    ]
-  },
-  {
-    "id": "course-3601",
-    "coursePkno": "3601",
-    "title": "全民一起瘋-運動健身舞蹈",
-    "category": "舞蹈",
-    "location": "新強公園",
-    "district": "鳳山區",
-    "address": "高雄市鳳山區新強公園",
-    "time": "1930~2130",
-    "startDate": "2026-05-04",
-    "endDate": "2026-07-24",
-    "registrationStartDate": "2026-04-07",
-    "registrationEndDate": "2026-04-27",
-    "status": "報名已截止",
-    "spotsTotal": 20,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "林群芳、吳羣芳、鄭文輝、周冠羽、侯麗玉、楊暮亭、倪葳、王心怡",
-    "description": "活動邀請相關專業師資，設計運動舞蹈及健身保健課程，以循序漸進的課程規劃實施。 第11週學員每10人1組自行組隊，編排舞蹈並錄製成果影片，本會聘請3位專業舞蹈老師評選，取1名頒發獎勵。",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=3601",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=3601",
-    "organizer": "中華民國運動訓練協會(高雄分會)",
-    "targetAudience": "不限制參與對象及比例、職工、女性",
-    "studentCategory": "一般",
-    "contactName": "尚廉迪",
-    "contactPhone": "(0931)104679",
-    "sessions": [
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150504",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150508",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150511",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150515",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150518",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150522",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150525",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150529",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150601",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150605",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150608",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150612",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150615",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150617",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150622",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150626",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150629",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150703",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150706",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150710",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150713",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150717",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150720",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      },
-      {
-        "topic": "全民一起瘋-運動健身舞蹈",
-        "dates": "1150724",
-        "time": "1930~2130",
-        "location": "新強公園",
-        "address": "高雄市鳳山區新強公園"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "全民一起瘋-運動健身舞蹈",
-    "activityPkno": "44821",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44821&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150407~1150427",
-    "rawCoursePeriod": "1150504~1150724",
-    "matchScore": 34,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位高度相符",
-      "辦理日期重疊",
-      "活動內容包含課程名稱",
-      "活動與課程名稱高度相近"
-    ]
-  },
-  {
     "id": "course-3975",
     "coursePkno": "3975",
     "title": "高雄市體育總會樂齡運動指導班-元極舞",
@@ -2354,19 +1715,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市體育總會樂齡運動指導班-元極舞",
-    "activityPkno": "44850",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44850&ACT_SOURCE_TP_CD=02",
+    "activityName": "高雄市體育總會樂齡運動班-槌球",
+    "activityPkno": "44846",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44846&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150401~1150427",
     "rawCoursePeriod": "1150505~1150728",
-    "matchScore": 32,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位高度相符",
       "辦理日期重疊",
-      "活動內容包含課程地點",
       "活動與課程名稱高度相近"
     ]
   },
@@ -2414,233 +1772,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市體育總會樂齡運動指導班-槌球",
-    "activityPkno": "44844",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44844&ACT_SOURCE_TP_CD=02",
+    "activityName": "高雄市體育總會樂齡運動班-槌球",
+    "activityPkno": "44846",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44846&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "0000115~0000425",
     "rawCoursePeriod": "1150505~1150728",
-    "matchScore": 32,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位高度相符",
       "辦理日期重疊",
-      "活動內容包含課程地點",
-      "活動與課程名稱高度相近"
-    ]
-  },
-  {
-    "id": "course-3798",
-    "coursePkno": "3798",
-    "title": "旗肌、旗力-樂齡肌力運動課",
-    "category": "舞蹈、體適能運動",
-    "location": "旗津區老人活動中心",
-    "district": "旗津區",
-    "address": "高雄市旗津區旗津三路900巷33號",
-    "time": "0900~1030",
-    "startDate": "2026-05-05",
-    "endDate": "2026-07-31",
-    "registrationStartDate": "2026-04-08",
-    "registrationEndDate": "2026-04-25",
-    "status": "報名已截止",
-    "spotsTotal": 20,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "具指導員資格講師群",
-    "description": "旗肌、旗力-樂齡肌力運動課-辦理內容",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=3798",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=3798",
-    "organizer": "高雄市立旗津醫院(委託財團法人私立高雄醫學大學經營)",
-    "targetAudience": "銀髮族",
-    "studentCategory": "銀髮族",
-    "contactName": "張家鳳",
-    "contactPhone": "(07)5712882",
-    "sessions": [
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150505",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150508",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150512",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150515",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150519",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150522",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150526",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150529",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150602",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150605",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150609",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150612",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150616",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150623",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150630",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150703",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150707",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150710",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150714",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150717",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150721",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150724",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150728",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      },
-      {
-        "topic": "旗肌、旗力-樂齡肌力運動課",
-        "dates": "1150731",
-        "time": "0900~1030",
-        "location": "旗津區老人活動中心",
-        "address": "高雄市旗津區旗津三路900巷33號"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "旗肌、旗力-樂齡肌力運動課",
-    "activityPkno": "44822",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44822&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150408~1150425",
-    "rawCoursePeriod": "1150505~1150731",
-    "matchScore": 36,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動內容包含課程名稱",
       "活動與課程名稱高度相近"
     ]
   },
@@ -2842,19 +1983,17 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市大昌里運動班-體適能肌力訓練",
-    "activityPkno": "44819",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44819&ACT_SOURCE_TP_CD=02",
+    "activityName": "台灣全適能健康促進協會運動班-全方位體適能",
+    "activityPkno": "44824",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44824&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150415~1150504",
     "rawCoursePeriod": "1150505~1150723",
-    "matchScore": 31,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位完全相同",
       "辦理日期重疊",
-      "活動與課程名稱高度相近"
+      "活動與課程名稱部分相近"
     ]
   },
   {
@@ -2894,19 +2033,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市體育總會樂齡運動指導班-排舞",
-    "activityPkno": "44847",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44847&ACT_SOURCE_TP_CD=02",
+    "activityName": "高雄市體育總會樂齡運動班-槌球",
+    "activityPkno": "44846",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44846&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "0000115~0000425",
     "rawCoursePeriod": "1150505~1150723",
-    "matchScore": 32,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位高度相符",
       "辦理日期重疊",
-      "活動內容包含課程地點",
       "活動與課程名稱高度相近"
     ]
   },
@@ -3108,20 +2244,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "全民一起瘋-運動健身舞蹈",
-    "activityPkno": "44821",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44821&ACT_SOURCE_TP_CD=02",
+    "activityName": "115年銀髮運動專班-老當益健運動共學班",
+    "activityPkno": "44884",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44884&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150407~1150427",
     "rawCoursePeriod": "1150505~1150723",
-    "matchScore": 34,
+    "matchScore": 14,
     "matchReasons": [
       "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位高度相符",
-      "辦理日期重疊",
-      "活動內容包含課程名稱",
-      "活動與課程名稱高度相近"
+      "辦理日期重疊"
     ]
   },
   {
@@ -3168,19 +2300,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市體育總會樂齡運動指導班-地面高爾夫球",
-    "activityPkno": "44848",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44848&ACT_SOURCE_TP_CD=02",
+    "activityName": "高雄市體育總會樂齡運動班-槌球",
+    "activityPkno": "44846",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44846&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150401~1150425",
     "rawCoursePeriod": "1150505~1150728",
-    "matchScore": 32,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位高度相符",
       "辦理日期重疊",
-      "活動內容包含課程地點",
       "活動與課程名稱高度相近"
     ]
   },
@@ -3221,19 +2350,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市體育總會職工運動指導班-太極拳",
-    "activityPkno": "44857",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44857&ACT_SOURCE_TP_CD=02",
+    "activityName": "高雄市體育總會婦女運動指導班-多元健身運動",
+    "activityPkno": "44852",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44852&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "0000115~0000425",
     "rawCoursePeriod": "1150505~1150723",
-    "matchScore": 32,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位高度相符",
       "辦理日期重疊",
-      "活動內容包含課程地點",
       "活動與課程名稱高度相近"
     ]
   },
@@ -3288,19 +2414,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市體育總會職工運動指導班-網球",
-    "activityPkno": "44843",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44843&ACT_SOURCE_TP_CD=02",
+    "activityName": "高雄市體育總會樂齡運動班-槌球",
+    "activityPkno": "44846",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44846&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150410~1150425",
     "rawCoursePeriod": "1150509~1150801",
-    "matchScore": 32,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位高度相符",
       "辦理日期重疊",
-      "活動內容包含課程地點",
       "活動與課程名稱高度相近"
     ]
   },
@@ -3441,16 +2564,15 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "全民瘋運動",
-    "activityPkno": "44823",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44823&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
+    "activityName": "115年高雄市「非認證村里運動專班」",
+    "activityPkno": "44881",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44881&ACT_SOURCE_TP_CD=02",
+    "matchConfidence": "medium",
     "rawRegistrationPeriod": "1150414~1150430",
     "rawCoursePeriod": "1150513~1150805",
-    "matchScore": 19,
+    "matchScore": 10,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
+      "辦理單位完全相同",
       "辦理日期重疊"
     ]
   },
@@ -4021,19 +3143,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "115年高雄市「認證村里運動專班」",
-    "activityPkno": "44863",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44863&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
+    "activityName": "115年高雄市「非認證村里運動專班」",
+    "activityPkno": "44881",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44881&ACT_SOURCE_TP_CD=02",
+    "matchConfidence": "medium",
     "rawRegistrationPeriod": "1150429~1150429",
     "rawCoursePeriod": "1150525~1150824",
-    "matchScore": 29,
+    "matchScore": 10,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱部分相近"
+      "辦理日期重疊"
     ]
   },
   {
@@ -4087,16 +3206,14 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "115年高雄市「認證村里運動專班」",
-    "activityPkno": "44863",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44863&ACT_SOURCE_TP_CD=02",
+    "activityName": "115年高雄市「非認證村里運動專班」",
+    "activityPkno": "44881",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44881&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150429~1150429",
     "rawCoursePeriod": "1150526~1150820",
-    "matchScore": 29,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位完全相同",
       "辦理日期重疊",
       "活動與課程名稱部分相近"
@@ -4191,19 +3308,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "115年高雄市「認證村里運動專班」",
-    "activityPkno": "44863",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44863&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
+    "activityName": "115年高雄市「非認證村里運動專班」",
+    "activityPkno": "44881",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44881&ACT_SOURCE_TP_CD=02",
+    "matchConfidence": "medium",
     "rawRegistrationPeriod": "1150429~1150429",
     "rawCoursePeriod": "1150601~1150819",
-    "matchScore": 29,
+    "matchScore": 10,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱部分相近"
+      "辦理日期重疊"
     ]
   },
   {
@@ -4295,19 +3409,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市體育總會職工運動指導班-足球",
-    "activityPkno": "44845",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44845&ACT_SOURCE_TP_CD=02",
+    "activityName": "高雄市體育總會樂齡運動班-槌球",
+    "activityPkno": "44846",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44846&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "0000115~0000515",
     "rawCoursePeriod": "1150602~1150820",
-    "matchScore": 32,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位高度相符",
       "辦理日期重疊",
-      "活動內容包含課程地點",
       "活動與課程名稱高度相近"
     ]
   },
@@ -4509,19 +3620,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "115年高醫岡山醫院樂齡健康動滋動體適能運動班",
-    "activityPkno": "44827",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44827&ACT_SOURCE_TP_CD=02",
+    "activityName": "台灣全適能健康促進協會運動班-全方位體適能",
+    "activityPkno": "44886",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44886&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150525~1150530",
     "rawCoursePeriod": "1150603~1150828",
-    "matchScore": 31,
+    "matchScore": 14,
     "matchReasons": [
       "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱高度相近"
+      "辦理日期重疊"
     ]
   },
   {
@@ -4668,93 +3776,17 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市體育總會職工運動指導班-跆拳道",
-    "activityPkno": "44859",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44859&ACT_SOURCE_TP_CD=02",
+    "activityName": "高雄市體育總會婦女運動指導班-多元健身運動",
+    "activityPkno": "44852",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44852&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150410~1150525",
     "rawCoursePeriod": "1150604~1150827",
-    "matchScore": 32,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位高度相符",
       "辦理日期重疊",
-      "活動內容包含課程地點",
       "活動與課程名稱高度相近"
-    ]
-  },
-  {
-    "id": "course-4066",
-    "coursePkno": "4066",
-    "title": "Zumba我最搖擺(第四梯次)",
-    "category": "舞蹈、其它(肌力雕塑)",
-    "location": "廣大久盛昌里聯合里活動中心1樓",
-    "district": "楠梓區",
-    "address": "高雄市楠梓區廣昌街175巷37號1樓",
-    "time": "1900~2030",
-    "startDate": "2026-06-05",
-    "endDate": "2026-09-02",
-    "registrationStartDate": "2026-05-31",
-    "registrationEndDate": "2026-06-01",
-    "status": "報名已截止",
-    "spotsTotal": 20,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "■ 健身俱樂部ZUMBA專業師資。",
-    "description": "活動費用：報名費 $500(不退費)+$1500保證金(課程出席達70%以上並完成體適能前、後測，課程結束後退還保證金1500元) 請洽台灣藝術與運動教育協會官方Line(id：@549rlztl)或臉書粉絲專頁報名活動 【課程辦理內容簡述】 本課程以「舞動樂趣 × 健康促進 × 團體互動」為核心理念，結合Zumba音樂節奏與有氧運動元素，讓學員在歡樂氛圍中培養規律運動習慣，促進身心健康與社區交流。課程共12週，每週2次、每次90分鐘，循序漸進由基礎到整合表現，並搭配體適能前後測，檢視運動成效。 【課程重點】 ■ 音樂帶動運動：以節奏為主導，透過律動提升協調與心肺功能。 ■ 教學模式：採「Follow Me」模仿學習，減少壓力、自然帶動。 ■ 間歇式訓練：高低強度交替，兼具燃脂與肌耐力訓練。 ■ 團體互動氛圍：以拍手、對看、隊形變換等設計促進參與感。",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4066",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4066",
-    "organizer": "台灣藝術與運動教育協會(高雄市)",
-    "targetAudience": "不限制參與對象及比例",
-    "studentCategory": "一般",
-    "contactName": "楊佳霖",
-    "contactPhone": "0981151057",
-    "sessions": [
-      {
-        "topic": "Zumba我最搖擺(第四梯次)",
-        "dates": "6月5,10,12,17,24日",
-        "time": "1900~2030",
-        "location": "廣大久盛昌里聯合里活動中心1樓",
-        "address": "高雄市楠梓區廣昌街175巷37號1樓"
-      },
-      {
-        "topic": "Zumba我最搖擺(第四梯次)",
-        "dates": "7月1,3,8,10,15,17,22,24,29,31日",
-        "time": "1900~2030",
-        "location": "廣大久盛昌里聯合里活動中心1樓",
-        "address": "高雄市楠梓區廣昌街175巷37號1樓"
-      },
-      {
-        "topic": "Zumba我最搖擺(第四梯次)",
-        "dates": "8月5,7,12,14,19,21,26,28日",
-        "time": "1900~2030",
-        "location": "廣大久盛昌里聯合里活動中心1樓",
-        "address": "高雄市楠梓區廣昌街175巷37號1樓"
-      },
-      {
-        "topic": "Zumba我最搖擺(第四梯次)",
-        "dates": "9月2日",
-        "time": "1900~2030",
-        "location": "廣大久盛昌里聯合里活動中心1樓",
-        "address": "高雄市楠梓區廣昌街175巷37號1樓"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "港都音浪(我最Zumba)",
-    "activityPkno": "44834",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44834&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150531~1150601",
-    "rawCoursePeriod": "1150605~1150902",
-    "matchScore": 29,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱部分相近"
     ]
   },
   {
@@ -4794,298 +3826,17 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市體育總會職工運動指導班-桌球",
-    "activityPkno": "44841",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44841&ACT_SOURCE_TP_CD=02",
+    "activityName": "高雄市體育總會樂齡運動班-槌球",
+    "activityPkno": "44846",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44846&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "0000115~0000525",
     "rawCoursePeriod": "1150606~1150823",
-    "matchScore": 32,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位高度相符",
       "辦理日期重疊",
-      "活動內容包含課程地點",
       "活動與課程名稱高度相近"
-    ]
-  },
-  {
-    "id": "course-4356",
-    "coursePkno": "4356",
-    "title": "國標舞入門",
-    "category": "舞蹈",
-    "location": "高雄市港都國標舞體育運動舞蹈協會",
-    "district": "前金區",
-    "address": "高雄市前金區自強二路170號5樓",
-    "time": "1030~1200",
-    "startDate": "2026-06-09",
-    "endDate": "2026-09-10",
-    "registrationStartDate": "2026-05-01",
-    "registrationEndDate": "2026-06-01",
-    "status": "報名已截止",
-    "spotsTotal": 20,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "許哲睿",
-    "description": "為讓初學者與樂齡族群能輕鬆接觸國標舞，本課程設計從「認識舞種」出發，介紹恰恰、華爾滋等舞風特性與基礎步伐，並透過暖身、節奏訓練與配合練習，增進身體平衡與柔軟度。課程以安全、樂趣與互動為核心，讓參與者在音樂中動出健康、舞出活力。",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4356",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4356",
-    "organizer": "高雄市港都國標舞體育運動舞蹈協會",
-    "targetAudience": "不限制參與對象及比例",
-    "studentCategory": "銀髮族",
-    "contactName": "許哲睿",
-    "contactPhone": "0954153051",
-    "sessions": [
-      {
-        "topic": "國標舞入門-課程介紹",
-        "dates": "1150609",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "基本步伐",
-        "dates": "1150616",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰入門",
-        "dates": "1150623",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰舞序",
-        "dates": "1150630",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰舞序",
-        "dates": "1150707",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰舞序",
-        "dates": "1150714",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰舞序",
-        "dates": "1150721",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "音樂節奏舞步訓練",
-        "dates": "1150728",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "身體律動與肢體訓練",
-        "dates": "1150804",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "舞步節拍、音樂與動作之協調",
-        "dates": "1150811",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "加強節拍與音樂性訓練",
-        "dates": "1150901",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰舞序音樂節拍總復習",
-        "dates": "1150908",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰舞序音樂節拍總復習",
-        "dates": "1150910",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰基本舞序",
-        "dates": "1150611",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰舞序",
-        "dates": "1150618",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰舞序",
-        "dates": "1150625",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰舞序",
-        "dates": "1150702",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰舞序",
-        "dates": "1150709",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰舞序",
-        "dates": "1150716",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "恰恰舞序",
-        "dates": "1150723",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "音樂節奏舞步訓練",
-        "dates": "1150730",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "身體律動與肢體訓練",
-        "dates": "1150806",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "舞步節拍、音樂與動作之協調",
-        "dates": "1150813",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      },
-      {
-        "topic": "加強節拍與音樂性訓練",
-        "dates": "1150903",
-        "time": "1030~1200",
-        "location": "高雄市港都國標舞體育運動舞蹈協會",
-        "address": "高雄市前金區自強二路170號5樓"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "舞出新姿，健康隨行－國標舞樂活課程",
-    "activityPkno": "44828",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44828&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150501~1150601",
-    "rawCoursePeriod": "1150609~1150910",
-    "matchScore": 27,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊"
-    ]
-  },
-  {
-    "id": "course-4063",
-    "coursePkno": "4063",
-    "title": "Zumba我最搖擺(第一梯次)",
-    "category": "舞蹈、其它(肌力雕塑)",
-    "location": "龍子里民眾活動中心2樓",
-    "district": "鼓山區",
-    "address": "高雄市鼓山區中華一路2133巷47號2樓",
-    "time": "1915~2045",
-    "startDate": "2026-06-09",
-    "endDate": "2026-08-27",
-    "registrationStartDate": "2026-05-31",
-    "registrationEndDate": "2026-06-01",
-    "status": "報名已截止",
-    "spotsTotal": 20,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "■ 健身俱樂部ZUMBA專業師資。",
-    "description": "活動費用：報名費 $500(不退費)+$1500保證金(課程出席達70%以上並完成體適能前、後測，課程結束後退還保證金1500元) 請洽台灣藝術與運動教育協會官方Line(id：@549rlztl)或臉書粉絲專頁報名活動 【課程辦理內容簡述】 本課程以「舞動樂趣 × 健康促進 × 團體互動」為核心理念，結合Zumba音樂節奏與有氧運動元素，讓學員在歡樂氛圍中培養規律運動習慣，促進身心健康與社區交流。課程共12週，每週2次、每次90分鐘，循序漸進由基礎到整合表現，並搭配體適能前後測，檢視運動成效。 【課程重點】 ■ 音樂帶動運動：以節奏為主導，透過律動提升協調與心肺功能。 ■ 教學模式：採「Follow Me」模仿學習，減少壓力、自然帶動。 ■ 間歇式訓練：高低強度交替，兼具燃脂與肌耐力訓練。 ■ 團體互動氛圍：以拍手、對看、隊形變換等設計促進參與感。",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4063",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4063",
-    "organizer": "台灣藝術與運動教育協會(高雄市)",
-    "targetAudience": "不限制參與對象及比例",
-    "studentCategory": "一般",
-    "contactName": "楊佳霖",
-    "contactPhone": "0981151057",
-    "sessions": [
-      {
-        "topic": "Zumba我最搖擺(第一梯次)",
-        "dates": "6月9,11,16,18,23,25,30日",
-        "time": "1915~2045",
-        "location": "龍子里民眾活動中心2樓",
-        "address": "高雄市鼓山區中華一路2133巷47號2樓"
-      },
-      {
-        "topic": "Zumba我最搖擺(第一梯次)",
-        "dates": "7月2,7,9,14,16,21,23,28,30日",
-        "time": "1915~2045",
-        "location": "龍子里民眾活動中心2樓",
-        "address": "高雄市鼓山區中華一路2133巷47號2樓"
-      },
-      {
-        "topic": "Zumba我最搖擺(第一梯次)",
-        "dates": "8月4,6,11,13,18,20,25,27日",
-        "time": "1915~2045",
-        "location": "龍子里民眾活動中心1樓",
-        "address": "高雄市鼓山區中華一路2133巷47號1樓"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "港都音浪(我最Zumba)",
-    "activityPkno": "44834",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44834&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150531~1150601",
-    "rawCoursePeriod": "1150609~1150827",
-    "matchScore": 29,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱部分相近"
     ]
   },
   {
@@ -5436,16 +4187,14 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "115年高雄市「認證村里運動專班」",
-    "activityPkno": "44863",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44863&ACT_SOURCE_TP_CD=02",
+    "activityName": "115年高雄市「非認證村里運動專班」",
+    "activityPkno": "44881",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44881&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150429~1150429",
     "rawCoursePeriod": "1150622~1151015",
-    "matchScore": 29,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位完全相同",
       "辦理日期重疊",
       "活動與課程名稱部分相近"
@@ -5970,219 +4719,6 @@
     ]
   },
   {
-    "id": "course-4325",
-    "coursePkno": "4325",
-    "title": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-    "category": "體適能運動、其它(有氧運動)",
-    "location": "高醫岡山醫院3樓講堂廣場",
-    "district": "岡山區",
-    "address": "高雄市岡山區捷安路8號",
-    "time": "1500~1700",
-    "startDate": "2026-07-02",
-    "endDate": "2026-09-22",
-    "registrationStartDate": "2026-06-15",
-    "registrationEndDate": "2026-06-26",
-    "status": "報名已截止",
-    "spotsTotal": 20,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "臧成怡 合格體適能中級指導員 謝光中 合格體適能中級指導員 陳佳杏 合格體適能中級指導員 李柏霖 合格體適能中級指導員",
-    "description": "課程內容包含有氧運動、肌力訓練、平衡訓練、緩和活動 並安排前、後測評估身體體適能(依學員身體狀況不同調整)",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4325",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4325",
-    "organizer": "財團法人私立高雄醫學大學附設高醫岡山醫院",
-    "targetAudience": "銀髮族",
-    "studentCategory": "銀髮族",
-    "contactName": "鄭秦佳",
-    "contactPhone": "(07)6261000#8087",
-    "sessions": [
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150702",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150707",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150709",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150714",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150716",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150721",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150723",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150728",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150730",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150804",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150806",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150811",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150813",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150818",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150820",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150825",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150827",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150901",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150903",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150908",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150910",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150915",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150917",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      },
-      {
-        "topic": "115年高醫岡山醫院樂齡健康動滋動體適能運動班B",
-        "dates": "1150922",
-        "time": "1500~1700",
-        "location": "高醫岡山醫院3樓講堂廣場",
-        "address": "高雄市岡山區捷安路8號"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "115年高醫岡山醫院樂齡健康動滋動體適能運動班",
-    "activityPkno": "44827",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44827&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150615~1150626",
-    "rawCoursePeriod": "1150702~1150922",
-    "matchScore": 31,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱高度相近"
-    ]
-  },
-  {
     "id": "course-4068",
     "coursePkno": "4068",
     "title": "高科大減重體適能運動班(一四)",
@@ -6380,357 +4916,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "國立高雄科技大學—減重體適能運動班",
-    "activityPkno": "44814",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44814&ACT_SOURCE_TP_CD=02",
+    "activityName": "115年高雄市「非認證村里運動專班」",
+    "activityPkno": "44881",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44881&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150401~1150401",
     "rawCoursePeriod": "1150702~1151001",
-    "matchScore": 31,
+    "matchScore": 14,
     "matchReasons": [
       "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱高度相近"
-    ]
-  },
-  {
-    "id": "course-4360",
-    "coursePkno": "4360",
-    "title": "中華民國格勞瑞體育發展協會籃球運動班",
-    "category": "籃球",
-    "location": "高雄市立鼓山高級中學 風雨球場",
-    "district": "鼓山區",
-    "address": "高雄市鼓山區明德路2號",
-    "time": "1900~2030",
-    "startDate": "2026-07-02",
-    "endDate": "2026-09-22",
-    "registrationStartDate": "2026-06-01",
-    "registrationEndDate": "2026-07-01",
-    "status": "報名已截止",
-    "spotsTotal": 25,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "聘請1名具備B級籃球教練證照之主教練，以及1名具備C級籃球教練證照之助理教練，確保教學品質與學員安全。",
-    "description": "『免費參加 再送專屬運動T恤』 1. 課程規劃與成果評鑑： • 循序漸進：課程內容由易到難，從個人基本功到團隊小組配合。 • 成果評鑑：課程最後一週將舉辦「3對3籃球循環賽」作為成果展演，讓學員應用所學，體驗競賽樂趣，並頒發結業證書及小獎品以茲鼓勵。 • 時數統計：本課程為期12週，每週2次，每次1.5小時，每週180分鐘，總計24堂課程，可達36小時。 • 上課地點：高雄市立鼓山高級中學 風雨球場 2. 體適能檢測： ● 前測：7/2(四）由市府指定之檢測單位，為全體學員實施「國民體適能前測」。 ● 後測：9/22（二）安排「國民體適能後測」，前後測間隔達12週，以評估課程帶來的體能改善效益。 ‼️前後測為必須參與項目，未完整參與將影響保證金退費 3.報名方式（3步驟）： 第(1)步驟： 1.請先註冊「運動i台灣」帳號（本平台）。 2.完成註冊後，於本頁活動點選「我要報名」。 第(2)步驟： 1. 報名後，請加入本課程LINE群組（LINE群組網址：https://line.me/ti/g/cFXthJpmyf） 2. 並查看群組兩個記事本內容，再進行第(3)步驟保證金繳交。 第(3)步驟： 1. 本課程為免費參加 2. 需繳交保證金新台幣2,000元 3. 繳交完成，請於LINE群組記事本留言帳號後五碼 【匯款資訊】 轉帳匯款、國泰世華ATM無卡存款 ● 國泰世華銀行：013 ● 銀行帳戶：277035 016025 【保證金退費標準】 1. 前後測皆出席，且課程出席率達90%以上（22堂含以上) → 全額退費 2. 前後測皆出席，且課程出席率達70%～90%(17-21堂） → 退還半額 3. 未完整參與前後測，或課程出席率低於70%（16堂含以下） → 不予退費 以上3步驟完成，即報名成功！",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4360",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4360",
-    "organizer": "社團法人中華民國格勞瑞體育發展協會",
-    "targetAudience": "不限制參與對象及比例",
-    "studentCategory": "一般",
-    "contactName": "黃奕嘉",
-    "contactPhone": "0928322924",
-    "sessions": [
-      {
-        "topic": "中華民國格勞瑞體育發展協會籃球運動班",
-        "dates": "1150702~1150922 每周二,四",
-        "time": "1900~2030",
-        "location": "高雄市立鼓山高級中學 風雨球場",
-        "address": "高雄市鼓山區明德路2號"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "中華民國格勞瑞體育發展協會籃球運動班",
-    "activityPkno": "44833",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44833&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150601~1150701",
-    "rawCoursePeriod": "1150702~1150922",
-    "matchScore": 31,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱高度相近"
-    ]
-  },
-  {
-    "id": "course-4065",
-    "coursePkno": "4065",
-    "title": "Zumba我最搖擺(第三梯次)",
-    "category": "舞蹈、其它(肌力雕塑)",
-    "location": "新上新中新下新光里聯合活動中心2樓",
-    "district": "左營區",
-    "address": "高雄市左營區立信路22號2樓",
-    "time": "1815~1945",
-    "startDate": "2026-07-03",
-    "endDate": "2026-10-02",
-    "registrationStartDate": "2026-05-31",
-    "registrationEndDate": "2026-06-01",
-    "status": "報名已截止",
-    "spotsTotal": 20,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "■ 健身俱樂部ZUMBA專業師資。",
-    "description": "活動費用：報名費 $500(不退費)+$1500保證金(課程出席達70%以上並完成體適能前、後測，課程結束後退還保證金1500元) 請洽台灣藝術與運動教育協會官方Line(id：@549rlztl)或臉書粉絲專頁報名活動 【課程辦理內容簡述】 本課程以「舞動樂趣 × 健康促進 × 團體互動」為核心理念，結合Zumba音樂節奏與有氧運動元素，讓學員在歡樂氛圍中培養規律運動習慣，促進身心健康與社區交流。課程共12週，每週2次、每次90分鐘，循序漸進由基礎到整合表現，並搭配體適能前後測，檢視運動成效。 【課程重點】 ■ 音樂帶動運動：以節奏為主導，透過律動提升協調與心肺功能。 ■ 教學模式：採「Follow Me」模仿學習，減少壓力、自然帶動。 ■ 間歇式訓練：高低強度交替，兼具燃脂與肌耐力訓練。 ■ 團體互動氛圍：以拍手、對看、隊形變換等設計促進參與感。",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4065",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4065",
-    "organizer": "台灣藝術與運動教育協會(高雄市)",
-    "targetAudience": "不限制參與對象及比例",
-    "studentCategory": "一般",
-    "contactName": "楊佳霖",
-    "contactPhone": "0981151057",
-    "sessions": [
-      {
-        "topic": "Zumba我最搖擺(第三梯次)",
-        "dates": "7月3,5,10,12,17,19,24,26,31日",
-        "time": "1815~1945",
-        "location": "新上新中新下新光里聯合活動中心2樓",
-        "address": "高雄市左營區立信路22號2樓"
-      },
-      {
-        "topic": "Zumba我最搖擺(第三梯次)",
-        "dates": "8月7,9,14,16,21,28,30日",
-        "time": "1815~1945",
-        "location": "新上新中新下新光里聯合活動中心2樓",
-        "address": "高雄市左營區立信路22號2樓"
-      },
-      {
-        "topic": "Zumba我最搖擺(第三梯次)",
-        "dates": "9月4,6,11,13,18,20,27日",
-        "time": "1815~1945",
-        "location": "新上新中新下新光里聯合活動中心2樓",
-        "address": "高雄市左營區立信路22號2樓"
-      },
-      {
-        "topic": "Zumba我最搖擺(第三梯次)",
-        "dates": "1151002",
-        "time": "1815~1945",
-        "location": "新上新中新下新光里聯合活動中心2樓",
-        "address": "高雄市左營區立信路22號2樓"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "港都音浪(我最Zumba)",
-    "activityPkno": "44834",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44834&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150531~1150601",
-    "rawCoursePeriod": "1150703~1151002",
-    "matchScore": 29,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱部分相近"
-    ]
-  },
-  {
-    "id": "course-4273",
-    "coursePkno": "4273",
-    "title": "活力拳擊全方位健康課程2",
-    "category": "技擊類",
-    "location": "飛越-拳擊&綜合武術運動中心",
-    "district": "楠梓區",
-    "address": "高雄市楠梓區德民路109號",
-    "time": "0900~1030",
-    "startDate": "2026-07-03",
-    "endDate": "2026-09-22",
-    "registrationStartDate": "2026-04-14",
-    "registrationEndDate": "2026-05-29",
-    "status": "報名已截止",
-    "spotsTotal": 20,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "高雄市綜合武術協會總教練朱怡彰 飛越拳擊與綜合武術運動中心教練劉明信 飛越拳擊與綜合武術運動中心教練陳明昌 飛越拳擊與綜合武術運動中心教練幸敬翔",
-    "description": "(一)授課對象：年齡 25 至 64 歲成人，無拳擊基礎亦可參加，每梯20 人。 (二)授課頻率：每週 2 次，每次90 分鐘(上午9時至10時30分)。 (三)授課師資：由具體育署認證或拳擊相關協會合格教練授課。 (四)教學方式：採分組互動、示範教學與體驗實作相結合，讓學員以安全、有趣的方式接觸拳擊。 (五)安全管理：提供必要護具、墊具及緊急醫療箱。 (六) 每人1,000元報名費(保證金)，完成全部課程60%者，予以全數退回。",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4273",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4273",
-    "organizer": "高雄市綜合武術協會",
-    "targetAudience": "不限制參與對象及比例",
-    "studentCategory": "一般",
-    "contactName": "朱怡彰",
-    "contactPhone": "(0912)195587",
-    "sessions": [
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150703",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150707",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150710",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150714",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150717",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150721",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150724",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150728",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150731",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150804",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150807",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150811",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150814",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150818",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150821",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150825",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150828",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150901",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150904",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150908",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150911",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150915",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150918",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      },
-      {
-        "topic": "活力拳擊全方位健康課程2",
-        "dates": "1150922",
-        "time": "0900~1030",
-        "location": "飛越-拳擊&綜合武術運動中心",
-        "address": "高雄市楠梓區德民路109號"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "活力拳擊全方位健康課程",
-    "activityPkno": "44832",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44832&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150414~1150529",
-    "rawCoursePeriod": "1150703~1150922",
-    "matchScore": 31,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱高度相近"
+      "辦理日期重疊"
     ]
   },
   {
@@ -6983,19 +5178,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "國立高雄科技大學—減重體適能運動班",
-    "activityPkno": "44814",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44814&ACT_SOURCE_TP_CD=02",
+    "activityName": "115年高雄市「非認證村里運動專班」",
+    "activityPkno": "44881",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44881&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150401~1150401",
     "rawCoursePeriod": "1150703~1150929",
-    "matchScore": 31,
+    "matchScore": 14,
     "matchReasons": [
       "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱高度相近"
+      "辦理日期重疊"
     ]
   },
   {
@@ -7070,19 +5262,17 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市體育總會多元水域運動指導班(龍舟、輕艇、立槳)",
-    "activityPkno": "44851",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44851&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
+    "activityName": "高雄市體育總會職工運動指導班-木球",
+    "activityPkno": "44858",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44858&ACT_SOURCE_TP_CD=02",
+    "matchConfidence": "medium",
     "rawRegistrationPeriod": "1150525~1150625",
     "rawCoursePeriod": "1150704~1151004",
-    "matchScore": 29,
+    "matchScore": 10,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位高度相符",
       "辦理日期重疊",
-      "活動與課程名稱高度相近"
+      "活動與課程名稱部分相近"
     ]
   },
   {
@@ -7199,232 +5389,15 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "攀樹指導員養成班",
-    "activityPkno": "44820",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44820&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
+    "activityName": "水中有氧-銀髮族、健身班",
+    "activityPkno": "44817",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44817&ACT_SOURCE_TP_CD=02",
+    "matchConfidence": "medium",
     "rawRegistrationPeriod": "1150518~1150526",
     "rawCoursePeriod": "1150704~1150919",
-    "matchScore": 31,
+    "matchScore": 8,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱高度相近"
-    ]
-  },
-  {
-    "id": "course-4811",
-    "coursePkno": "4811",
-    "title": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-    "category": "體適能運動、其它(體適能運動)",
-    "location": "高雄市大社區觀音社區發展協會",
-    "district": "大社區",
-    "address": "高雄市大社區觀音里新生街51號",
-    "time": "0900~1030",
-    "startDate": "2026-07-06",
-    "endDate": "2026-10-08",
-    "registrationStartDate": "2026-04-01",
-    "registrationEndDate": "2026-04-01",
-    "status": "報名已截止",
-    "spotsTotal": 30,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "中華民國體適能瑜珈協會師資",
-    "description": "課程將依學員的體適能狀況，採取循序漸進的方式，從基礎暖身與核心穩定開始，逐步延伸至心肺耐力、肌力、柔軟度與平衡訓練，並搭配功能性動作練習，讓學員能安全且有效地提升體能。",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4811",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4811",
-    "organizer": "中華民國體適能瑜珈協會",
-    "targetAudience": "銀髮族",
-    "studentCategory": "銀髮族",
-    "contactName": "袁安兒",
-    "contactPhone": "(07)3832855",
-    "sessions": [
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150706",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150710",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150720",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150724",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150727",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150731",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150803",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150807",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150810",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150813",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150817",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150821",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150828",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150831",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150904",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150907",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150910",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150914",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150918",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150921",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150924",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1151005",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1151008",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(大社觀音)",
-        "dates": "1150917",
-        "time": "0900~1030",
-        "location": "高雄市大社區觀音社區發展協會",
-        "address": "高雄市大社區觀音里新生街51號"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "中華民國體適能瑜珈協會—活力體適能運動班",
-    "activityPkno": "44840",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44840&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150401~1150401",
-    "rawCoursePeriod": "1150706~1151008",
-    "matchScore": 31,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱高度相近"
+      "辦理單位完全相同"
     ]
   },
   {
@@ -7497,79 +5470,6 @@
       "官方場次主題完全相同",
       "辦理單位完全相同",
       "辦理日期重疊"
-    ]
-  },
-  {
-    "id": "course-4064",
-    "coursePkno": "4064",
-    "title": "Zumba我最搖擺(第二梯次)",
-    "category": "舞蹈、其它(肌力雕塑)",
-    "location": "左營區崇實/自助里聯合活動中心1樓",
-    "district": "左營區",
-    "address": "高雄市左營區先鋒路293號1樓",
-    "time": "1500~1630、1530~1700",
-    "startDate": "2026-07-06",
-    "endDate": "2026-10-01",
-    "registrationStartDate": "2026-07-04",
-    "registrationEndDate": "2026-07-05",
-    "status": "報名已截止",
-    "spotsTotal": 20,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "■ 健身俱樂部ZUMBA專業師資。",
-    "description": "活動費用：報名費 $500(不退費)+$1500保證金(課程出席達70%以上並完成體適能前、後測，課程結束後退還保證金1500元) 請洽台灣藝術與運動教育協會官方Line(id：@549rlztl)或臉書粉絲專頁報名活動 【課程辦理內容簡述】 本課程以「舞動樂趣 × 健康促進 × 團體互動」為核心理念，結合Zumba音樂節奏與有氧運動元素，讓學員在歡樂氛圍中培養規律運動習慣，促進身心健康與社區交流。課程共12週，每週2次、每次90分鐘，循序漸進由基礎到整合表現，並搭配體適能前後測，檢視運動成效。 【課程重點】 ■ 音樂帶動運動：以節奏為主導，透過律動提升協調與心肺功能。 ■ 教學模式：採「Follow Me」模仿學習，減少壓力、自然帶動。 ■ 間歇式訓練：高低強度交替，兼具燃脂與肌耐力訓練。 ■ 團體互動氛圍：以拍手、對看、隊形變換等設計促進參與感。",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4064",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=4064",
-    "organizer": "台灣藝術與運動教育協會(高雄市)",
-    "targetAudience": "不限制參與對象及比例",
-    "studentCategory": "一般",
-    "contactName": "楊佳霖",
-    "contactPhone": "0981151057",
-    "sessions": [
-      {
-        "topic": "Zumba我最搖擺(第二梯次)",
-        "dates": "7月6,9,13,16,20,23,27,30日",
-        "time": "1500~1630",
-        "location": "左營區崇實/自助里聯合活動中心1樓",
-        "address": "高雄市左營區先鋒路293號1樓"
-      },
-      {
-        "topic": "Zumba我最搖擺(第二梯次)",
-        "dates": "8月3,6,10,13,17,20,27,31日",
-        "time": "1530~1700",
-        "location": "左營區崇實/自助里聯合活動中心1樓",
-        "address": "高雄市左營區先鋒路293號1樓"
-      },
-      {
-        "topic": "Zumba我最搖擺(第二梯次)",
-        "dates": "9月3,7,10,14,17,21,24日",
-        "time": "1530~1700",
-        "location": "左營區崇實/自助里聯合活動中心1樓",
-        "address": "高雄市左營區先鋒路293號1樓"
-      },
-      {
-        "topic": "Zumba我最搖擺(第二梯次)",
-        "dates": "1151001",
-        "time": "1530~1700",
-        "location": "左營區崇實/自助里聯合活動中心1樓",
-        "address": "高雄市左營區先鋒路293號1樓"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "港都音浪(我最Zumba)",
-    "activityPkno": "44834",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44834&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150704~1150705",
-    "rawCoursePeriod": "1150706~1151001",
-    "matchScore": 29,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱部分相近"
     ]
   },
   {
@@ -7820,231 +5720,15 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市體育總會職工運動指導班-劍道",
-    "activityPkno": "44842",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44842&ACT_SOURCE_TP_CD=02",
+    "activityName": "高雄市體育總會職工運動指導班-木球",
+    "activityPkno": "44858",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44858&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "0000115~0000625",
     "rawCoursePeriod": "1150707~1150924",
-    "matchScore": 32,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位高度相符",
-      "辦理日期重疊",
-      "活動內容包含課程地點",
-      "活動與課程名稱高度相近"
-    ]
-  },
-  {
-    "id": "course-3958",
-    "coursePkno": "3958",
-    "title": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-    "category": "體適能運動、其它(體適能運動)",
-    "location": "永安中正堂",
-    "district": "永安區",
-    "address": "高雄市永安區永安里永安路43號",
-    "time": "0930~1100",
-    "startDate": "2026-07-08",
-    "endDate": "2026-10-07",
-    "registrationStartDate": "2026-04-01",
-    "registrationEndDate": "2026-04-01",
-    "status": "報名已截止",
-    "spotsTotal": 30,
-    "spotsAvailable": null,
-    "fee": "未提供",
-    "instructor": "中華民國體適能瑜珈協會師資",
-    "description": "課程將依學員的體適能狀況，採取循序漸進的方式，從基礎暖身與核心穩定開始，逐步延伸至心肺耐力、肌力、柔軟度與平衡訓練，並搭配功能性動作練習，讓學員能安全且有效地提升體能。",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=3958",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/PFM05/PFM0560M_02V1.aspx?PKNO=3958",
-    "organizer": "中華民國體適能瑜珈協會",
-    "targetAudience": "銀髮族",
-    "studentCategory": "銀髮族",
-    "contactName": "袁安兒",
-    "contactPhone": "(07)3832855",
-    "sessions": [
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150708",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150715",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150717",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150722",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150724",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150729",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150731",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150805",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150807",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150812",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150814",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150819",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150821",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150902",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150904",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150909",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150911",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150916",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150918",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150923",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1151002",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1151007",
-        "time": "0930~1100",
-        "location": "永安永安宮的教室(在面對永安宮的右手邊)",
-        "address": "高雄市永安區永安里永安路49號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150908",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      },
-      {
-        "topic": "體瑜協—銀髮活力體適能運動班(永安中正堂)",
-        "dates": "1150915",
-        "time": "0930~1100",
-        "location": "永安中正堂",
-        "address": "高雄市永安區永安里永安路43號"
-      }
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "activityName": "中華民國體適能瑜珈協會—活力體適能運動班",
-    "activityPkno": "44840",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44840&ACT_SOURCE_TP_CD=02",
-    "matchConfidence": "high",
-    "rawRegistrationPeriod": "1150401~1150401",
-    "rawCoursePeriod": "1150708~1151007",
-    "matchScore": 31,
-    "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
       "辦理日期重疊",
       "活動與課程名稱高度相近"
     ]
@@ -9237,19 +6921,17 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "高雄市大昌里運動班-體適能肌力訓練",
-    "activityPkno": "44819",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44819&ACT_SOURCE_TP_CD=02",
+    "activityName": "台灣全適能健康促進協會運動班-全方位體適能",
+    "activityPkno": "44824",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44824&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150415~1150803",
     "rawCoursePeriod": "1150804~1151022",
-    "matchScore": 31,
+    "matchScore": 12,
     "matchReasons": [
-      "官方場次地址完全相同",
-      "官方場次主題完全相同",
       "辦理單位完全相同",
       "辦理日期重疊",
-      "活動與課程名稱高度相近"
+      "活動與課程名稱部分相近"
     ]
   },
   {
@@ -9446,19 +7128,16 @@
     ],
     "source": "運動i臺灣計畫",
     "sourceVerified": true,
-    "activityName": "銀髮族運動推廣課程",
-    "activityPkno": "44839",
-    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44839&ACT_SOURCE_TP_CD=02",
+    "activityName": "115年中華國際全方位照護學會社區運動促進課程",
+    "activityPkno": "44826",
+    "activityDetailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=3&PKNO=44826&ACT_SOURCE_TP_CD=02",
     "matchConfidence": "high",
     "rawRegistrationPeriod": "1150801~1150807",
     "rawCoursePeriod": "1150808~1151031",
-    "matchScore": 31,
+    "matchScore": 20,
     "matchReasons": [
       "官方場次地址完全相同",
-      "官方場次主題完全相同",
-      "辦理單位完全相同",
-      "辦理日期重疊",
-      "活動與課程名稱高度相近"
+      "辦理單位完全相同"
     ]
   },
   {
