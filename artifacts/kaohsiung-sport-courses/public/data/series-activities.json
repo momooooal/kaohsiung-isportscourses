@@ -3272,53 +3272,5 @@
     "county": "高雄市",
     "countyVerified": true,
     "rawActivityPeriod": "1151016~1151018"
-  },
-  {
-    "id": "series-44836",
-    "itemType": "series-activity",
-    "activityPkno": "44836",
-    "activityNo": "A000025016",
-    "title": "2026風行盃迷你網球年終賽",
-    "category": "網球活動",
-    "categorySource": "official-api",
-    "location": "高雄市鳳山區立志街281號",
-    "district": "鳳山區",
-    "districts": [
-      "鳳山區"
-    ],
-    "address": "高雄市鳳山區立志街281號",
-    "time": "0900~1700",
-    "startDate": "2026-10-17",
-    "endDate": "2026-10-18",
-    "status": "已結束",
-    "spotsTotal": null,
-    "spotsAvailable": null,
-    "fee": "須收取費用，實際費用請洽活動主辦單位",
-    "instructor": "不適用",
-    "description": "[2026風行盃迷你網球年終賽]",
-    "registrationUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=2&PKNO=44836&ACT_SOURCE_TP_CD=02",
-    "detailUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=2&PKNO=44836&ACT_SOURCE_TP_CD=02",
-    "activityWebsite": "",
-    "organizer": "高雄市網球推廣協會",
-    "targetAudience": "不限制參與對象及比例",
-    "studentCategory": "",
-    "contactName": "高雄市網球推廣協會 阮慧貞 0913882633",
-    "contactPhone": "全國登山日北部場/南部場 主辦單位電話：(02)2594-2108",
-    "sessions": [
-      {
-        "dates": "10月17,18日",
-        "time": "0900~1700",
-        "address": "高雄市鳳山區立志街281號",
-        "topic": "2026風行盃迷你網球年終賽"
-      }
-    ],
-    "topics": [
-      "2026風行盃迷你網球年終賽"
-    ],
-    "source": "運動i臺灣計畫",
-    "sourceVerified": true,
-    "county": "高雄市",
-    "countyVerified": true,
-    "rawActivityPeriod": "1151017~1151018"
   }
 ]
